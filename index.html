@@ -81,7 +81,9 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);fo
 .pubs{list-style:none;margin:0;padding:0}
 .pubs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}
 .pubs li:first-child{border-top:0;padding-top:0}
-.pubs a{font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+.pubs a{font-weight:500;text-decoration-thickness:1px;text-underline-offset:3px}
+.sub{font-size:21px;font-weight:800;color:var(--red);margin:44px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--red)}
+.sub.first{margin-top:0}
 .pubs a:hover{color:var(--blue)}
 .pubs small{display:block;color:var(--soft);font-size:15px;grid-column:1}
 .venue{color:var(--soft);font-size:15px;white-space:nowrap;text-align:right}
@@ -190,7 +192,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <div>
     <ul class="pubs" id="pubs"></ul>
     <p style="margin-top:16px"><a href="https://scholar.google.com/citations?user=WAAquOgAAAAJ&amp;hl=en" style="font-weight:700;color:var(--red)">See all publications on Google Scholar →</a></p>
-    <h3 style="margin:36px 0 12px">Patents</h3>
+    <h3 class="sub">Patents</h3>
     <p style="color:var(--soft)">Five US patents and applications from Intel in sensing, speech and on-device AI.</p>
     <ul class="pubs" id="pats"></ul>
   </div>
@@ -199,9 +201,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <section class="band" id="writing"><div class="wrap two">
   <h2>Writing and guides</h2>
   <div>
-    <h3 style="margin-bottom:12px">Google for Developers blog</h3>
+    <h3 class="sub first">Google for Developers blog</h3>
     <ul class="pubs" id="blogs"></ul>
-    <h3 style="margin:36px 0 12px">Guides on keras.io</h3>
+    <h3 class="sub">Guides on keras.io</h3>
     <ul class="pubs" id="guides"></ul>
   </div>
 </div></section>
