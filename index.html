@@ -114,7 +114,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .lnk{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;margin:2px 0 4px}
 .lnk .gh{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1.5px solid var(--red);border-radius:999px;font-size:14px;line-height:1}
 .lnk .gh:hover{background:var(--red);color:#fff;text-decoration:none}
-@media(max-width:900px){.gfam{grid-template-columns:minmax(0,1fr)}.peaks{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+.feat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0;background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;margin-bottom:24px}
+.feat img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+.feat-tx{padding:24px 28px;display:flex;flex-direction:column;gap:10px;justify-content:center;align-items:flex-start}
+.feat-ev{color:var(--red);font-weight:700;font-size:15px}
+.feat h3{font-size:24px;line-height:1.2}
+.feat p{color:var(--soft);margin:0}
+.feat:hover h3{text-decoration:underline}
+@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.gfam{grid-template-columns:minmax(0,1fr)}.peaks{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.fig{height:560px}}
 @media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.fig{height:560px}.links{gap:2px 14px}.links a{font-size:15px}.pubs li{grid-template-columns:minmax(0,1fr)}.venue{text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
@@ -210,6 +217,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 <section class="band alt" id="speaking"><div class="wrap">
   <h2>Speaking</h2>
+  <a class="feat" href="https://www.youtube.com/watch?v=gATa_9Dogz4">
+    <img src="img/io2025.jpg" alt="Divyashree presenting on stage at Google I/O 2025" width="800" height="449" loading="lazy">
+    <div class="feat-tx">
+      <span class="feat-ev">Featured talk · Google I/O 2025</span>
+      <h3>Train your JAX models using model.fit() in Keras 3</h3>
+      <p>An introduction to the Keras ecosystem on JAX: training with familiar Keras APIs, KerasHub pretrained models, LoRA fine-tuning, and Keras Recommenders.</p>
+      <span class="btn main">Watch on YouTube →</span>
+    </div>
+  </a>
   <div class="talks" id="talks"></div>
 </div></section>
 
