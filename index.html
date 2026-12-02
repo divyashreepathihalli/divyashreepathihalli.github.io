@@ -299,11 +299,11 @@ const talks=[
  ['Keynote speaker','WCCI–IJCNN 2024, Yokohama, Japan','var(--red)'],
  ['Google I/O','2025','var(--blue)'],
  ['Grace Hopper Celebration','2023 and 2025','var(--green)'],
- ['Women in ML Symposium','2022 and 2023','var(--amber)'],
+ ['Women in ML Symposium','2022 and 2023','var(--amber)','https://medium.com/@japjotsaggu31/pick-your-own-framework-keras-3-0-at-wiml-symposium-2023-3768d0a349a1','Read an attendee’s recap of the 2023 workshop →'],
  ['SciPy','2023','var(--blue)'],
  ['Southern Data Science Conference','2022','var(--green)']
 ];
-document.getElementById('talks').innerHTML=talks.map(t=>`<div class="talk" style="--c:${t[2]}"><h3>${t[0]}</h3><span>${t[1]}</span></div>`).join('');
+document.getElementById('talks').innerHTML=talks.map(t=>`<div class="talk" style="--c:${t[2]}"><h3>${t[0]}</h3><span>${t[1]}</span>${t[3]?`<a class="gh" href="${t[3]}">${t[4]}</a>`:''}</div>`).join('');
 
 const peaks=[
  ['Kilimanjaro',5895,'19,341 ft','Tanzania','summit',true],
