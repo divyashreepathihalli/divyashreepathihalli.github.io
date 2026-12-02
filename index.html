@@ -291,16 +291,16 @@ const pats=[
 document.getElementById('pats').innerHTML=pats.map(p=>`<li><a href="${p[1]}">${p[0]}</a><span class="venue">${p[2]}</span></li>`).join('');
 
 const blogs=[
- ['Using KerasHub for easy end-to-end machine learning workflows with Hugging Face','https://developers.googleblog.com/en/load-model-weights-from-safetensors-into-kerashub-multi-framework-machine-learning/','Jun 2025','With Yufeng Guo and Monica Song'],
- ['Introducing Keras Hub: Your one-stop shop for pretrained models','https://developers.googleblog.com/en/introducing-keras-hub-for-pretrained-models/','Oct 2024','With Luciano Martins']
+ ['Using KerasHub for easy end-to-end machine learning workflows with Hugging Face','https://developers.googleblog.com/en/load-model-weights-from-safetensors-into-kerashub-multi-framework-machine-learning/','Jun 2025',''],
+ ['Introducing Keras Hub: Your one-stop shop for pretrained models','https://developers.googleblog.com/en/introducing-keras-hub-for-pretrained-models/','Oct 2024','']
 ];
 const guides=[
  ['How to use Keras with NNX backend','https://keras.io/guides/keras_nnx_guide/','Aug 2025',''],
- ['RAG Pipeline with KerasHub','https://keras.io/keras_hub/guides/rag_pipeline_with_keras_hub/','Jul 2025','With Laxmareddy Patlolla'],
- ['Function Calling with KerasHub models','https://keras.io/keras_hub/guides/function_calling_with_keras_hub/','Jul 2025','With Laxmareddy Patlolla'],
- ['Loading Hugging Face Transformers Checkpoints','https://keras.io/keras_hub/guides/hugging_face_keras_integration/','Jun 2025','With Laxma Reddy Patlolla'],
- ['Semantic Segmentation with KerasHub','https://keras.io/keras_hub/guides/semantic_segmentation_deeplab_v3/','Oct 2024','With Sachin Prasad and Ian Stenbit'],
- ['Segment Anything in KerasHub','https://keras.io/keras_hub/guides/segment_anything_in_keras_hub/','Oct 2024','With Tirth Patel and Ian Stenbit'],
+ ['RAG Pipeline with KerasHub','https://keras.io/keras_hub/guides/rag_pipeline_with_keras_hub/','Jul 2025',''],
+ ['Function Calling with KerasHub models','https://keras.io/keras_hub/guides/function_calling_with_keras_hub/','Jul 2025',''],
+ ['Loading Hugging Face Transformers Checkpoints','https://keras.io/keras_hub/guides/hugging_face_keras_integration/','Jun 2025',''],
+ ['Semantic Segmentation with KerasHub','https://keras.io/keras_hub/guides/semantic_segmentation_deeplab_v3/','Oct 2024',''],
+ ['Segment Anything in KerasHub','https://keras.io/keras_hub/guides/segment_anything_in_keras_hub/','Oct 2024',''],
  ['Migrating Keras 2 code to multi-backend Keras 3','https://keras.io/guides/migrating_to_keras_3/','Oct 2023','']
 ];
 const li=a=>a.map(p=>`<li><a href="${p[1]}">${p[0]}</a><span class="venue">${p[2]}</span>${p[3]?`<small>${p[3]}</small>`:''}</li>`).join('');
