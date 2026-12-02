@@ -105,7 +105,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .peak h3{margin-top:12px}
 .peak .ht{font-weight:700;font-variant-numeric:tabular-nums}
 .peak span{display:block;color:var(--soft);font-size:15px}
-@media(max-width:600px){.peaks{grid-template-columns:repeat(2,minmax(0,1fr))}.peak .hill{height:140px}}
+@media(max-width:600px){.peaks,.climb .peaks{grid-template-columns:repeat(2,minmax(0,1fr))}.peak .hill{height:140px}}
 .gfam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 40px;margin-top:20px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px}
 .gfam p{color:var(--soft);font-size:15px}
 .gfam .chips span{border-color:var(--c);font-size:14px;padding:5px 12px}
@@ -121,7 +121,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .feat h3{font-size:24px;line-height:1.2}
 .feat p{color:var(--soft);margin:0}
 .feat:hover h3{text-decoration:underline}
-@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.gfam{grid-template-columns:minmax(0,1fr)}.peaks{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+.climb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px 40px;align-items:start}
+.climb figure{margin:0}
+.climb figure img{display:block;width:100%;height:auto;border-radius:14px}
+.climb figcaption{color:var(--soft);font-size:14px;margin-top:8px}
+.climb .peaks{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.climb{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:minmax(0,1fr)}.gfam{grid-template-columns:minmax(0,1fr)}.peaks{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.fig{height:560px}}
 @media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.fig{height:560px}.links{gap:2px 14px}.links a{font-size:15px}.pubs li{grid-template-columns:minmax(0,1fr)}.venue{text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
@@ -231,8 +236,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 <section class="band" id="climbs"><div class="wrap">
   <h2>Climbs and treks</h2>
-  <p>Outside work I climb mountains. These are a few favourites, drawn to scale.</p>
-  <div class="peaks" id="peaks"></div>
+  <div class="climb">
+    <figure>
+      <img src="img/kilimanjaro.jpg" alt="Divyashree at the Uhuru Peak summit sign on Mount Kilimanjaro, 5,895 m" width="1400" height="1054" loading="lazy">
+      <figcaption>Uhuru Peak, Kilimanjaro · 5,895 m, the highest point in Africa</figcaption>
+    </figure>
+    <div>
+      <p>Outside work I climb mountains. These are a few favourites, drawn to scale.</p>
+      <div class="peaks" id="peaks"></div>
+    </div>
+  </div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
