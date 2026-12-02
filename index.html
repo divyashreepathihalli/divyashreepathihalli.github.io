@@ -123,7 +123,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     <div>
       <h1>Divyashree Sreepathihalli</h1>
       <div class="role">Staff Engineer · ML infrastructure and developer productivity · GPU/TPU · San Jose, CA</div>
-      <p>I build the frameworks and tools that make deep learning run well everywhere. As Technical Lead for Keras at Google, I own one framework that runs across JAX, PyTorch and TensorFlow on GPUs and TPUs. I founded Kinetic and KerasHub, and before Google I defined AI platform requirements as an architect at Intel.</p>
+      <p>I build the frameworks and tools that make deep learning run well everywhere. As Technical Lead for Keras at Google, I own one framework that runs across JAX, PyTorch and TensorFlow on GPUs and TPUs. I also founded and lead Kinetic and KerasHub, and before Google I defined AI platform requirements as an architect at Intel.</p>
       <div class="btns">
         <a class="btn main" href="#contact">Get in touch</a>
         <a class="btn" href="https://www.linkedin.com/in/divyashree-sreepathihalli-a25196105/">LinkedIn</a>
@@ -133,8 +133,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     </div>
     <div class="facts">
       <div class="fact"><span>Technical Lead</span><b>Keras</b></div>
-      <div class="fact"><span>Founder</span><b>Kinetic</b></div>
-      <div class="fact"><span>Founder</span><b>KerasHub</b></div>
+      <div class="fact"><span>Founder and Technical Lead</span><b>Kinetic</b></div>
+      <div class="fact"><span>Founder and Technical Lead</span><b>KerasHub</b></div>
       <div class="fact"><span>Frontier open models</span><b>Gemma</b></div>
     </div>
   </div>
@@ -148,7 +148,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <h2>About</h2>
   <div>
     <p>I'm a staff engineer with more than nine years across ML infrastructure, deep learning framework internals and the boundary between hardware and software.</p>
-    <p>At Google I'm the Technical Lead for Keras, setting its direction and owning integrations and releases so that the same code runs on JAX, PyTorch and TensorFlow, on GPUs and TPUs, release after release. I founded Kinetic, which removes the setup cost of running code on remote accelerators, and KerasHub, a pretrained-model library kept consistent and reproducible across backends.</p>
+    <p>At Google I'm the Technical Lead for Keras, setting its direction and owning integrations and releases so that the same code runs on JAX, PyTorch and TensorFlow, on GPUs and TPUs, release after release. I also founded and am Technical Lead for Kinetic, which removes the setup cost of running code on remote accelerators, and KerasHub, a pretrained-model library kept consistent and reproducible across backends.</p>
     <p>Earlier, as a Platform Architect at Intel, I defined AI requirements across silicon, software and product. Today I'm the technical anchor for cross-org workstreams of 10+ engineers, leading through design and code review.</p>
   </div>
 </div></section>
@@ -232,8 +232,8 @@ const C={google:'var(--red)',intel:'var(--green)',zazu:'var(--amber)'};
 const jobs=[
  {from:2021.6,to:2026.95,label:'Aug 2021 – Present',t:'Staff AI Software Engineer',co:'Google',place:'Mountain View, CA',k:'google',pts:[
   '<b>Technical Lead for Keras</b>: set long-term technical direction and own integrations, maintenance and releases for one framework running across JAX, PyTorch and TensorFlow, keeping backends compatible and tested release over release.',
-  'Founded <b>Kinetic</b>, which runs a local Python function on remote GPU/TPU accelerators with a single decorator, so engineers skip environment setup and go straight from code to accelerator runs. Adopted by internal teams and external startups.',
-  'Founded <b>KerasHub</b>, a multi-backend pretrained-model library: 49 architectures and 233 variants with consistent APIs and reproducible baselines across frameworks.',
+  'Founded and lead <b>Kinetic</b> as Technical Lead. It runs a local Python function on remote GPU/TPU accelerators with a single decorator, so engineers skip environment setup and go straight from code to accelerator runs. Adopted by internal teams and external startups.',
+  'Founded and lead <b>KerasHub</b> as Technical Lead. It is a multi-backend pretrained-model library with 49 architectures and 233 variants with consistent APIs and reproducible baselines across frameworks.',
   'Improved <b>Keras performance</b> by adding optimized attention and compute kernels, including Flash Attention and Splash Attention for TPUs.',
   'Integrated the <b>Flax NNX</b> backend into Keras, enabling fine-grained state control, custom training workflows and cross-framework interoperability.',
   'Led <b>Gemma</b> model-family implementations and open-source releases in Keras (LLMs, VLMs, embeddings), aligning timelines with research and partner teams.',
@@ -251,8 +251,8 @@ document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div cla
 
 const proj=[
  {n:'Keras',gh:'https://github.com/keras-team/keras',doc:'https://keras.io/',d:'Technical Lead for one deep learning framework that runs on JAX, PyTorch and TensorFlow, across GPUs and TPUs. Added Flash and Splash Attention kernels for faster training and inference.',tags:['Framework internals','Performance','Multi-backend'],c:'var(--red)',s:1},
- {n:'Kinetic',gh:'https://github.com/keras-team/kinetic',doc:'https://kinetic.readthedocs.io/',d:'Founder. Runs a local Python function on remote GPU/TPU accelerators with one decorator, with no environment setup.',tags:['Developer tooling','Accelerators','Founder'],c:'var(--amber)',s:2},
- {n:'KerasHub',gh:'https://github.com/keras-team/keras-hub',doc:'https://keras.io/keras_hub/',kg:'https://www.kaggle.com/organizations/keras/models',d:'Founder. 49 architectures and 233 pretrained model variants with consistent APIs and reproducible baselines.',tags:['Model library','Reproducibility','Founder'],c:'var(--green)',s:3},
+ {n:'Kinetic',gh:'https://github.com/keras-team/kinetic',doc:'https://kinetic.readthedocs.io/',d:'Founder and Technical Lead. Runs a local Python function on remote GPU/TPU accelerators with one decorator, with no environment setup.',tags:['Developer tooling','Accelerators','Founder and Tech Lead'],c:'var(--amber)',s:2},
+ {n:'KerasHub',gh:'https://github.com/keras-team/keras-hub',doc:'https://keras.io/keras_hub/',kg:'https://www.kaggle.com/organizations/keras/models',d:'Founder and Technical Lead. 49 architectures and 233 pretrained model variants with consistent APIs and reproducible baselines.',tags:['Model library','Reproducibility','Founder and Tech Lead'],c:'var(--green)',s:3},
  {n:'Gemma in Keras',d:'Led implementations and open-source releases of the Gemma family in Keras, from Gemma 4 to PaliGemma and EmbeddingGemma.',tags:['LLMs','VLMs','Open source'],c:'var(--blue)',s:4},
  {n:'Flax NNX backend',d:'Integrated Flax NNX into Keras for fine-grained state control, custom training loops and cross-framework use.',tags:['JAX','Flax NNX','Interop'],c:'var(--red)',s:5},
  {n:'Project Athena',d:'At Intel, led AI proofs of concept, including user-state detection on low-resolution depth sensors.',tags:['On-device AI','Sensing','Intel'],c:'var(--blue)',s:6}
