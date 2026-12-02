@@ -81,7 +81,8 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);fo
 .venue{color:var(--soft);font-size:15px;white-space:nowrap;text-align:right}
 .talks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px}
 .talk{background:var(--bg);border-radius:10px;padding:16px 18px;border-left:6px solid var(--c)}
-.talk span{display:block;color:var(--soft);font-size:15px}
+.talk span{display:block;color:var(--soft);font-size:15px;margin-bottom:4px}
+.talk .gh{display:block}
 .contact{background:var(--ink);color:var(--bg)}
 .contact .btn{border-color:var(--bg);color:var(--bg)}
 .contact .btn.main{color:#fff;border-color:var(--red)}
@@ -296,14 +297,14 @@ const li=a=>a.map(p=>`<li><a href="${p[1]}">${p[0]}</a><span class="venue">${p[2
 document.getElementById('blogs').innerHTML=li(blogs);
 document.getElementById('guides').innerHTML=li(guides);
 const talks=[
- ['Keynote speaker','WCCI–IJCNN 2024, Yokohama, Japan','var(--red)'],
- ['Google I/O','2025','var(--blue)'],
- ['Grace Hopper Celebration','2023 and 2025','var(--green)'],
- ['Women in ML Symposium','2022 and 2023','var(--amber)','https://medium.com/@japjotsaggu31/pick-your-own-framework-keras-3-0-at-wiml-symposium-2023-3768d0a349a1','Read an attendee’s recap of the 2023 workshop →'],
- ['SciPy','2023','var(--blue)'],
- ['Southern Data Science Conference','2022','var(--green)']
+ ['Keynote speaker','WCCI–IJCNN 2024, Yokohama, Japan','var(--red)',[['https://resourcecenter.cis.ieee.org/conferences/wcci-2024/ciswcci2024conf0280','Watch the keynote (IEEE) →']]],
+ ['Google I/O','2025 · Train your JAX models using model.fit() in Keras 3','var(--blue)',[['https://www.youtube.com/watch?v=gATa_9Dogz4','Watch on YouTube →']]],
+ ['Grace Hopper Celebration','2023 and 2025','var(--green)',[]],
+ ['Women in ML Symposium','2022 and 2023','var(--amber)',[['https://www.youtube.com/watch?v=pstsh2C2roc','2022: Diffusion models with KerasCV →'],['https://www.youtube.com/watch?v=0HcYOcFBQlk','2023: Keras, Shortcut to AI mastery →'],['https://medium.com/@japjotsaggu31/pick-your-own-framework-keras-3-0-at-wiml-symposium-2023-3768d0a349a1','An attendee’s recap of the 2023 workshop →']]],
+ ['SciPy','2023 · Explore generative models in AI with Keras','var(--blue)',[['https://www.youtube.com/watch?v=aRhMwo5na90','Watch on YouTube →']]],
+ ['Southern Data Science Conference','2022 · Keras: Deep Learning Made Easier','var(--green)',[['https://www.youtube.com/watch?v=6wpY0U-aMoc','Watch on YouTube →']]]
 ];
-document.getElementById('talks').innerHTML=talks.map(t=>`<div class="talk" style="--c:${t[2]}"><h3>${t[0]}</h3><span>${t[1]}</span>${t[3]?`<a class="gh" href="${t[3]}">${t[4]}</a>`:''}</div>`).join('');
+document.getElementById('talks').innerHTML=talks.map(t=>`<div class="talk" style="--c:${t[2]}"><h3>${t[0]}</h3><span>${t[1]}</span>${t[3].map(l=>`<a class="gh" href="${l[0]}">${l[1]}</a>`).join('')}</div>`).join('');
 
 const peaks=[
  ['Kilimanjaro',5895,'19,341 ft','Tanzania','summit',true],
