@@ -129,6 +129,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .photos img{display:block;width:100%;height:auto;border-radius:14px}
 .photos figcaption{color:var(--soft);font-size:14px;margin-top:8px}
 @media(max-width:600px){.photos{grid-template-columns:minmax(0,1fr)}}
+.namerow{display:flex;align-items:center;gap:20px;margin-bottom:10px}
+.namerow h1{margin:0}
+.headshot{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--red)}
+@media(max-width:600px){.headshot{width:88px;height:88px}.namerow{gap:14px}}
 @media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.gfam{grid-template-columns:minmax(0,1fr)}.peaks{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.fig{height:560px}}
 @media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.fig{height:560px}.links{gap:2px 14px}.links a{font-size:15px}.pubs li{grid-template-columns:minmax(0,1fr)}.venue{text-align:left}}
@@ -144,7 +148,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <header class="band" id="top"><div class="wrap">
   <div class="hero">
     <div>
-      <h1>Divyashree Sreepathihalli</h1>
+      <div class="namerow"><img class="headshot" src="img/headshot.jpg" alt="Portrait of Divyashree Sreepathihalli" width="132" height="132"><h1>Divyashree Sreepathihalli</h1></div>
       <div class="role">Staff Engineer · ML infrastructure and developer productivity · GPU/TPU · Mountain View, CA</div>
       <p>I build the frameworks and tools that make deep learning run well everywhere. As Technical Lead for Keras at Google, I own one framework that runs across JAX, PyTorch and TensorFlow on GPUs and TPUs. I also founded and lead Kinetic and KerasHub, and before Google I defined AI platform requirements as an architect at Intel.</p>
       <div class="btns">
