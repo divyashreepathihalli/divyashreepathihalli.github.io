@@ -133,7 +133,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .namerow h1{margin:0}
 .headshot{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--red)}
 @media(max-width:600px){.headshot{width:88px;height:88px}.namerow{gap:14px}}
-@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.gfam{grid-template-columns:minmax(0,1fr)}.peaks{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+.hob{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 40px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.hob h3{font-size:24px}
+.hob p{color:var(--soft);font-size:15px;margin:10px 0 14px}
+.hob ul{margin:0;padding-left:18px}
+.hob li{margin-bottom:8px}
+@media(max-width:900px){.hob{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:minmax(0,1fr)}.gfam{grid-template-columns:minmax(0,1fr)}.peaks{grid-template-columns:repeat(3,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.fig{height:560px}}
 @media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.fig{height:560px}.links{gap:2px 14px}.links a{font-size:15px}.pubs li{grid-template-columns:minmax(0,1fr)}.venue{text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
@@ -251,7 +256,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <div class="talks" id="talks"></div>
 </div></section>
 
-<section class="band" id="climbs"><div class="wrap">
+<section class="band" id="hobby"><div class="wrap">
+  <h2>Hobby projects</h2>
+  <div class="hob">
+    <div>
+      <h3>FinCue</h3>
+      <div class="where">Contributor · 14 merged pull requests · 2026</div>
+      <p>A personal finance app that links bank and brokerage accounts through Plaid to track cashflow, spending, trips, subscriptions, investments and property.</p>
+      <div class="lnk"><a class="gh" href="https://github.com/poornas2505/Fincue">GitHub →</a></div>
+    </div>
+    <ul>
+      <li><b>Security hardening:</b> verified Plaid webhook signatures, added rate limiting to sign-in, sync and webhooks, hardened Google sign-in and sessions, and required confirmed email and password sign-in.</li>
+      <li><b>Access control:</b> scoped trips and mortgage accounts to their owner, made plan-tier changes admin-only, and locked down network-exposed defaults.</li>
+      <li><b>Supply chain and CI:</b> upgraded vulnerable dependencies and added dependency audits and secret scanning to CI.</li>
+      <li><b>Audit fixes and docs:</b> resolved the findings of a security audit and rewrote the security documentation to match the code.</li>
+      <li><b>Shipping:</b> added a production start mode, a synthetic demo-data seed with README screenshots, and noncommercial licensing.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band alt" id="climbs"><div class="wrap">
   <h2>Climbs and treks</h2>
   <div class="photos">
     <figure class="ph-kili">
