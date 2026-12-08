@@ -135,6 +135,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 @media(max-width:600px){.headshot{width:88px;height:88px}.namerow{gap:14px}}
 .hob{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 40px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
 .hob h3{font-size:24px}
+.hob+.hob{margin-top:20px}
 .hob p{color:var(--soft);font-size:15px;margin:10px 0 14px}
 .hob ul{margin:0;padding-left:18px}
 .hob li{margin-bottom:8px}
@@ -258,6 +259,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 <section class="band" id="hobby"><div class="wrap">
   <h2>Hobby projects</h2>
+  <div class="hob">
+    <div>
+      <h3>JAXRobot</h3>
+      <div class="where">Creator · open source on PyPI · 2026</div>
+      <p>A robot learning library in JAX: train robot policies on Hugging Face Hub datasets and scale the same training step from one CPU to a TPU slice. Early release (v0.1.0).</p>
+      <div class="lnk"><a class="gh" href="https://github.com/divyashreepathihalli/JAXRobot">GitHub →</a><a class="gh" href="https://pypi.org/project/jaxrobot/">PyPI →</a></div>
+    </div>
+    <ul>
+      <li><b>Data:</b> reads robot datasets from the Hugging Face Hub as they are (parquet + video), with action chunking, padding masks and a threaded data loader.</li>
+      <li><b>Policies:</b> implemented ACT (CVAE + transformer with a ResNet-18 backbone) in Flax NNX and Optax, with torchvision weight import.</li>
+      <li><b>Training at scale:</b> one jitted train step with data-parallel sharding from a single CPU to a TPU slice, and Orbax checkpoints with resume.</li>
+      <li><b>Sim and hardware:</b> evaluation in Gymnasium simulators such as ALOHA and in pure-JAX environments (MJX, Brax), plus a fixed-rate control loop for real robots.</li>
+    </ul>
+  </div>
   <div class="hob">
     <div>
       <h3>FinCue</h3>
